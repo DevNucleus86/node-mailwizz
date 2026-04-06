@@ -8,10 +8,6 @@ With top-notch support, extensive documentation, and a developer-friendly enviro
 
 ## Documentation
 
-### **[View Full API Documentation](https://mikelcalvo.github.io/node-mailwizz/)**
-
-Interactive OpenAPI documentation with code examples for all endpoints.
-
 ## Installation
 
 ```bash
@@ -113,19 +109,11 @@ campaigns
 | `Customers` | Customer management |
 | `Health` | Lightweight ping (read-only) |
 
-For detailed documentation and all available methods, see the **[API Documentation](https://mikelcalvo.github.io/node-mailwizz/)**.
 
 ## Contributing
 
 Got an idea or facing an issue? Jump right in with a pull request or spark a discussion with an issue.
 
-## Acknowledgments
-
-A huge shoutout to the brilliant minds behind the evolution of this library:
-
-- **[ntlzz93](https://github.com/ntlzz93)**: For crafting the original library that started it all.
-- **[chgonzalez9](https://github.com/chgonzalez9)**: For helping with the migration to TypeScript.
-- **[kodjunkie](https://github.com/kodjunkie)**: For contributing the unsubscribe method.
 
 ## License
 
